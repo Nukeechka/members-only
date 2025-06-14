@@ -1,0 +1,15 @@
+<%= link_to "Sign in", "users/sign_in"%>
+<% @posts.each do |post| %>
+<h2>
+	<%= post.title%>
+</h2>
+<h4>
+	<% if user_signed_in?%>
+		<%= post.user.email%>
+	<% end %>
+</h4>
+<p>
+	<%= post.content%>
+</p>
+<hr>
+<% end %>
